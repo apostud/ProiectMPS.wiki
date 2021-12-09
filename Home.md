@@ -10,8 +10,8 @@ https://ocw.cs.pub.ro/courses/mps/proiect/proiect-2
 
 ## Membrii echipei
 
-* **Diana Apostu-Croitoru** (343C2) - Team Leader
-* **Maria-Aurelia Cadar** (342C5) - Developer
+* **Diana Apostu-Croitoru** - Team Leader
+* **Maria-Aurelia Cadar** - Developer
 * **Olescu Andreea-Lorena** - Developer
 * **Duca Stefania-Andreea** - Tester
 * **Duta Ana-Maria** - Project Manager
