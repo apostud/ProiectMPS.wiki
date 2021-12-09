@@ -38,18 +38,18 @@ TODO
 * Saptamana 8 - Alegerea tehnologiilor folosite, impartirea taskurilor
 
 ## Integration testing
-* **Top-down**
+* **Top-down** \\
 Testarea top-down presupune integrarea și testarea modulelor începând cu cele de la nivelul cel mai inalt. Avantajul este că logica și flowurile principale de date sunt testate mai devreme, deci orice greșeala de design este depistată în timp util. 
 Avantaje: complexitate redusa, potrivire pe tema proiectului, timp redus de implementare
       
 ## Abordări de Integrare
 
-* **Integrarea verticală**
+* **Integrarea verticală** \\
 Integrarea verticală presupune crearea de componente cvasi-autonome. În acest scop, fiecare componentă va duplica părți din funcționalitatea celorlalte, inclusiv storage.
 Avantajul este că, odată ce componentele au fost concepute și implementate în acest fel, ele pot fi integrate în sistem cu costuri și impact minim.
 
 ## Componente diferite in functie de utilizator
-* **Registered - Admin**
+* **Registered - Admin** 
 
 * Pagina de login
 * Meniul aplicatiei - poate crea camere, poate schimba setarile camerelor
