@@ -64,4 +64,4 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
 * Pagina de login
 * Meniul aplicatiei - participa la joc in mod pasiv/activ in functie de setarile camerei
 
-* Backend + Baza de date
+* **Backend + Baza de date**
