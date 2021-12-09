@@ -20,7 +20,7 @@ https://ocw.cs.pub.ro/courses/mps/proiect/proiect-2
 
 * **Baza de date** - MongoDB
 * **Server** - Node.js + Express
-* **Frontend** - ReactJS
+* **Frontend** - ReactJS/Angular
 
 ## Document organizare
 TODO
@@ -36,3 +36,9 @@ TODO
 
 ## Milestones
 * Saptamana 8 - Alegerea tehnologiilor folosite, impartirea taskurilor
+
+## Integration testing
+* **Top-down**
+Testarea top-down presupune integrarea și testarea modulelor începând cu cele de la nivelul cel mai inalt. Avantajul este că logica și flowurile principale de date sunt testate mai devreme, deci orice greșeala de design este depistată în timp util. 
+Avantaje: complexitate redusa, potrivire pe tema proiectului, timp redus de implementare
+          
