@@ -10,11 +10,11 @@ https://ocw.cs.pub.ro/courses/mps/proiect/proiect-2
 
 ## Membrii echipei
 
-* **Diana Apostu-Croitoru** - Team Leader
+* **Diana Apostu-Croitoru** - Project Manager
 * **Maria-Aurelia Cadar** - Developer
 * **Olescu Andreea-Lorena** - Developer
 * **Duca Stefania-Andreea** - Tester
-* **Duta Ana-Maria** - Project Manager
+* **Duta Ana-Maria** - Team Leader
 
 ## Tehnologii folosite
 
