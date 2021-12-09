@@ -51,15 +51,17 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
 ## Componente diferite in functie de utilizator
 * **Registered - Admin**
 
-Pagina de login
-Meniul aplicatiei - poate crea camere, poate schimba setarile camerelor
+* Pagina de login
+* Meniul aplicatiei - poate crea camere, poate schimba setarile camerelor
 
 * **Registered - Player**
 
-Pagina de login
-Meniul aplicatiei - participa la joc activ, alege camera
+* Pagina de login
+* Meniul aplicatiei - participa la joc activ, alege camera
 
 * **Guest**
 
-Pagina de login
-Meniul aplicatiei - participa la joc in mod pasiv/activ in functie de setarile camerei
+* Pagina de login
+* Meniul aplicatiei - participa la joc in mod pasiv/activ in functie de setarile camerei
+
+* Backend + Baza de date
