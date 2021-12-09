@@ -48,3 +48,18 @@ Avantaje: complexitate redusa, potrivire pe tema proiectului, timp redus de impl
 Integrarea verticală presupune crearea de componente cvasi-autonome. În acest scop, fiecare componentă va duplica părți din funcționalitatea celorlalte, inclusiv storage.
 Avantajul este că, odată ce componentele au fost concepute și implementate în acest fel, ele pot fi integrate în sistem cu costuri și impact minim.
 
+## Componente diferite in functie de utilizator
+* **Registered - Admin**
+
+* Pagina de login
+* Meniul aplicatiei - poate crea camere, poate schimba setarile camerelor
+
+* **Registered - Player**
+
+* Pagina de login
+* Meniul aplicatiei - participa la joc activ, alege camera
+
+* **Guest**
+
+* Pagina de login
+* Meniul aplicatiei - participa la joc in mod pasiv/activ in functie de setarile camerei
