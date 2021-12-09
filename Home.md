@@ -1,0 +1,38 @@
+# Aplicație pentru gestionarea de jocuri tip party games
+
+
+## Introducere
+
+Proiectul va realiza o platforma pentru gestionarea si participarea utilizatorilor la jocuri de petrecere in mediul online. Aplicatia va implementa
+urmatoarele functionalitati: managementul utilizatorilor și al autentificării, crearea și configurarea camerelor de jocuri, afișarea de informații
+despre acestea, managementul interfeței / layout-ului, dar si realizarea unui joc demo. Mai multe informatii sunt afisate pe pagina proiectului:
+https://ocw.cs.pub.ro/courses/mps/proiect/proiect-2
+
+## Membrii echipei
+
+* **Diana Apostu-Croitoru** (343C2) - Team Leader
+* **Maria-Aurelia Cadar** (342C5) - Developer
+* **Olescu Andreea-Lorena** - Developer
+* **Duca Stefania-Andreea** - Tester
+* **Duta Ana-Maria** - Project Manager
+
+## Tehnologii folosite
+
+* **Baza de date** - MongoDB
+* **Server** - Node.js + Express
+* **Frontend** - ReactJS
+
+## Document organizare
+TODO
+
+## Coding style
+
+[JavaScript Coding Style](https://javascript.info/coding-style)
+
+
+## Resurse folosite
+
+* [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
+
+## Milestones
+* Saptamana 8 - Alegerea tehnologiilor folosite, impartirea taskurilor
