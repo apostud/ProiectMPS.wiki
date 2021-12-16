@@ -74,17 +74,16 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
           aplicarea metodologiei alese
 
 ## Managementul riscului
-<br />   Principalele riscurile:
-
-* Intarziere terminare task-uri din cauza timpului insuficient.
-* Membri ai echipei care nu au suficienta experienta/ lucreaza cu tehnologii noi si implementarea se realizeaza mai greu.
-* Numar mare de activitati(teme + proiecte).
-* Nepotrivire program membri echipa.
-<br /> Posibile rezolvari:
-* Organizarea mai buna a timpului este o posibila solutie.
-* Membrii echipei se ajuta la nevoie pentru a termina mai rapid.
-* Prioritizarea activitatilor.
-* Compromisuri pentru a organiza intalnirile       
+* **Principalele riscurile**:
+<br /> Intarziere terminare task-uri din cauza timpului insuficient.
+<br /> Membri ai echipei care nu au suficienta experienta/ lucreaza cu tehnologii noi si implementarea se realizeaza mai greu.
+<br /> Numar mare de activitati(teme + proiecte).
+<br />  Nepotrivire program membri echipa.
+* **Posibile rezolvari**:
+<br />  Organizarea mai buna a timpului este o posibila solutie.
+<br />  Membrii echipei se ajuta la nevoie pentru a termina mai rapid.
+<br />  Prioritizarea activitatilor.
+<br />  Compromisuri pentru a organiza intalnirile       
 ## Raportarea problemelor și acțiuni de corecție
 
 ·  Pentru a raporta problemele din cadrul proiectului de MPS, vom folosi API-ul pus la dispozitie de github [Issues Github](https://docs.github.com/en/rest/reference/issues). API-ul Issues va permite vizualizarea și gestionarea problemelor,
