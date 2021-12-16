@@ -91,7 +91,7 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
 inclusiv problemele asignate, comentariile, etichetele și reperele.
 
 ## Asigurarea calitatii
-Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa fiecare etapa realizata, pentru a mimimaliza riscurile si pwnreu a evita eventualele probleme.
+Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa fiecare etapa realizata, pentru a mimimaliza riscurile si pentru a evita eventualele probleme.
 
 <br /> Procesul de review va include:
 
@@ -103,7 +103,7 @@ Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa 
 * Review-ul documentelor finale
 
 ## Testing and Quality Check
-<br /> Testele vor fi realizate pe baza scenatiilor stabilite in etapa de planificare. La final vom realiza un document de testare intern vom acoperi calitatea testarii, rezultatele fiind discutate apoi in cadreul echipei pentru a ne asigura ca sistemul a fost integral testat.
+<br /> Testele vor fi realizate pe baza scenariilor stabilite in etapa de planificare. La final vom realiza un document de testare intern vom acoperi calitatea testarii, rezultatele fiind discutate apoi in cadreul echipei pentru a ne asigura ca sistemul a fost integral testat.
 
 ## Revizii și audituri
 Reviziile si auditurile vor fi realizate de catre membrii echipei.
