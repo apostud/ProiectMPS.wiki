@@ -66,7 +66,7 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
 
 * **Backend + Baza de date**
 
-* **Standarde**
+## Standarde
 
 ·         Coding standards – Angular/ReactJS
 
@@ -74,5 +74,38 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
 
 ·         Test Standards – IEEE Standard for software test documentation
 
-* **Metrici**
-·         LOC  - liniile de cod care vor masura dimensiunea software-ului
+## Metrici
+·         LOC  - liniile de cod care vor masura dimensiunea software-ului, complexitatea software-ului, timpii de executie,
+          aplicarea metodologiei alese
+
+## Managementul riscului
+<br />   Posibile riscuri:
+
+* Intarziere terminare task-uri din cauza timpului insuficient.
+* Membri ai echipei care nu au suficienta experienta/ lucreaza cu tehnologii noi si implementarea se realizeaza mai greu.
+* Numar mare de activitati(teme + proiecte).
+* Nepotrivire program membri echipa.
+<br /> Posibile rezolvari:
+* Organizarea mai buna a timpului este o posibila solutie.
+* Membrii echipei se ajuta la nevoie pentru a termina mai rapid.
+* Prioritizarea activitatilor.
+* Compromisuri pentru a organiza intalnirile       
+## Raportarea problemelor și acțiuni de corecție
+
+·  Pentru a raporta problemele din cadrul proiectului de MPS, vom folosi API-ul pus la dispozitie de github [Issues Github](https://docs.github.com/en/rest/reference/issues). API-ul Issues va permite vizualizarea și gestionarea problemelor,
+inclusiv problemele asignate, comentariile, etichetele și reperele.
+
+## Asigurarea calitatii
+Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa fiecare etapa realizata, pentru a mimimaliza riscurile si pwnreu a evita eventualele probleme.
+
+<br /> Procesul de review va include:
+
+* Design Review
+* Implemementation Review(review-ul componentelor- ce functii vom avea, ce tabele in baza de date vom crea, astfel incat sa a coperim toate cerintele)
+* Code review(dupa scrierea fiecarei functii)
+* Test case review(fiecare test case va fi revizuit de o a doua persoana pentru a avea 2 perspective)
+* Reviewuri dupa fiecare intalnire in care prezentam statutul proiectului(informal)
+* Review-ul documentelor finale
+
+## Testing and Quality Check
+<br /> Testele vor fi realizate pe baza scenatiilor stabilite in etapa de planificare. La final vom realiza un document de testare intern vom acoperi calitatea testarii, rezultatele fiind discutate apoi in cadreul echipei pentru a ne asigura ca sistemul a fost integral testat.
