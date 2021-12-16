@@ -107,6 +107,10 @@ Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa 
 ## Revizii și audituri
 Reviziile si auditurile vor fi realizate de catre membrii echipei.
 
+## Software Development Process
+<br /> 1. Etapa de cerinte: Vom analiza cerintele pentru a dezvolta planul de implementare al proiectului
+<br /> 2. Etapa de proiectare: Pe baza cerintelor vom imparti pasii de dezvoltare in task-uri ce vor fi impartite in cadrul membrilor echipei pentru a fi implementati
+<br /> 3. Etapa de implementare si testare: Vom implementa pasii discutati in etapa de proiectare si vom aduce schimbari in cazul in care in urma testarii se vor descoperi bug-uri sau daca vor aparea modificari din partea
 ## Training
 
 * [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
