@@ -111,3 +111,4 @@ Reviziile si auditurile vor fi realizate de catre membrii echipei.
 ## Training
 
 * [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
+* [Laboratoare MPS](https://ocw.cs.pub.ro/courses/mps)
