@@ -31,6 +31,7 @@ TODO
 
 ## Milestones
 * Saptamana 8 - Alegerea tehnologiilor folosite, impartirea taskurilor
+* Saptamana 9 - Realizare software quality assurance plan, realizarea container-ului pentru backend, stabilirea entitatilor pentru proiect
 
 ## Integration testing
 * **Top-down**
