@@ -29,11 +29,6 @@ TODO
 
 [JavaScript Coding Style](https://javascript.info/coding-style)
 
-
-## Resurse folosite
-
-* [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
-
 ## Milestones
 * Saptamana 8 - Alegerea tehnologiilor folosite, impartirea taskurilor
 
@@ -112,3 +107,7 @@ Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa 
 
 ## Revizii și audituri
 Reviziile si auditurile vor fi realizate de catre membrii echipei.
+
+## Training
+
+* [Laboratoare PW](https://ocw.cs.pub.ro/courses/pw)
