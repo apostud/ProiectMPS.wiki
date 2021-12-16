@@ -65,3 +65,14 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
 * Meniul aplicatiei - participa la joc in mod pasiv/activ in functie de setarile camerei
 
 * **Backend + Baza de date**
+
+* **Standarde**
+
+·         Coding standards – Angular/ReactJS
+
+·         Coding Documents standards – [Documentatie](https://nodejs.org/api/)
+
+·         Test Standards – IEEE Standard for software test documentation
+
+* **Metrici**
+·         LOC  - liniile de cod care vor masura dimensiunea software-ului
