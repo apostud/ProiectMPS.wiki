@@ -79,7 +79,7 @@ Avantajul este că, odată ce componentele au fost concepute și implementate î
           aplicarea metodologiei alese
 
 ## Managementul riscului
-<br />   Posibile riscuri:
+<br />   Principalele riscurile:
 
 * Intarziere terminare task-uri din cauza timpului insuficient.
 * Membri ai echipei care nu au suficienta experienta/ lucreaza cu tehnologii noi si implementarea se realizeaza mai greu.
@@ -109,3 +109,6 @@ Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa 
 
 ## Testing and Quality Check
 <br /> Testele vor fi realizate pe baza scenatiilor stabilite in etapa de planificare. La final vom realiza un document de testare intern vom acoperi calitatea testarii, rezultatele fiind discutate apoi in cadreul echipei pentru a ne asigura ca sistemul a fost integral testat.
+
+## Revizii și audituri
+Reviziile si auditurile vor fi realizate de catre membrii echipei.
