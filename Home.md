@@ -91,7 +91,6 @@ inclusiv problemele asignate, comentariile, etichetele și reperele.
 
 ## Asigurarea calitatii
 Asigurarea calitatii pentru acest proiect va include review-uri periodice, dupa fiecare etapa realizata, pentru a mimimaliza riscurile si pentru a evita eventualele probleme.
-
 <br /> Procesul de review va include:
 * Design Review
 * Implemementation Review(review-ul componentelor- ce functii vom avea, ce tabele in baza de date vom crea, astfel incat sa a coperim toate cerintele)
